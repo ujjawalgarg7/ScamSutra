@@ -1,0 +1,80 @@
+[
+  {
+    "case": "corroborated",
+    "input": "Business: Aurora Tin Capital\nSender website: aurora-tin.example\nRegistration ID: DEMO-REG-AURORA\nSEBI-registered. SEBI ID: DEMO-SEBI-AURORA",
+    "verdict": "Corroborated",
+    "business_id": "DEMO-BIZ-AURORA"
+  },
+  {
+    "case": "impersonation",
+    "input": "Business: Aurora Tin Capital\nSender website: aurora-tin-offers.example\nWe are SEBI-registered. SEBI ID: DEMO-SEBI-AURORA",
+    "verdict": "Likely impersonation",
+    "business_id": "DEMO-BIZ-AURORA"
+  },
+  {
+    "case": "same-name ambiguity",
+    "input": "Mica Harbor Services",
+    "verdict": "Unverified",
+    "business_id": null
+  },
+  {
+    "case": "same-name resolved by sender",
+    "input": "Business: Mica Harbor Services\nSender website: mica-harbor-south.example",
+    "verdict": "Corroborated",
+    "business_id": "DEMO-BIZ-MICA-SOUTH"
+  },
+  {
+    "case": "same-name conflicting candidate signals",
+    "input": "Business: Mica Harbor Services\nSender website: mica-harbor-south.example\nRegistration ID: DEMO-REG-MICA-NORTH",
+    "verdict": "Unverified",
+    "business_id": null
+  },
+  {
+    "case": "closed",
+    "input": "Amber Lantern Trading",
+    "verdict": "Closed business",
+    "business_id": "DEMO-BIZ-AMBER"
+  },
+  {
+    "case": "fabricated",
+    "input": "Business: Velvet Meteor Finance\nSender website: velvet-meteor.example\nRegistration ID: DEMO-REG-VELVET\nSEBI-registered",
+    "verdict": "Unverified",
+    "business_id": null
+  },
+  {
+    "case": "missing regulator record",
+    "input": "Business: Cedar Loom Works\nWebsite: cedar-loom.example\nSEBI-registered",
+    "verdict": "Unverified",
+    "business_id": "DEMO-BIZ-CEDAR"
+  },
+  {
+    "case": "missing GST",
+    "input": "Paper Fern Studio",
+    "verdict": "Unverified",
+    "business_id": "DEMO-BIZ-PAPER"
+  },
+  {
+    "case": "no recorded website",
+    "input": "Business: Cloud Thimble Logistics\nWebsite: cloud-thimble-new.example",
+    "verdict": "Unverified",
+    "business_id": "DEMO-BIZ-CLOUD"
+  },
+  {
+    "case": "unchecked sender and claims",
+    "input": "Brass Quill Advisory",
+    "verdict": "Unverified",
+    "business_id": "DEMO-BIZ-BRASS"
+  },
+  {
+    "case": "claimed GST belongs to another firm",
+    "input": "Business: Plum Relay Retail\nWebsite: plum-relay.example\nGST ID: DEMO-GST-COPPER",
+    "verdict": "Unverified",
+    "business_id": "DEMO-BIZ-PLUM"
+  },
+  {
+    "case": "corroborated nonregulated firm",
+    "input": "Business: Copper Finch Media\nWebsite: copper-finch.example\nGST ID: DEMO-GST-COPPER",
+    "verdict": "Corroborated",
+    "business_id": "DEMO-BIZ-COPPER"
+  }
+]

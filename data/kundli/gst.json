@@ -1,0 +1,47 @@
+[
+  {
+    "id": "DEMO-GST-AURORA",
+    "business_id": "DEMO-BIZ-AURORA",
+    "status": "active"
+  },
+  {
+    "id": "DEMO-GST-MICA-NORTH",
+    "business_id": "DEMO-BIZ-MICA-NORTH",
+    "status": "active"
+  },
+  {
+    "id": "DEMO-GST-MICA-SOUTH",
+    "business_id": "DEMO-BIZ-MICA-SOUTH",
+    "status": "active"
+  },
+  {
+    "id": "DEMO-GST-AMBER",
+    "business_id": "DEMO-BIZ-AMBER",
+    "status": "cancelled"
+  },
+  {
+    "id": "DEMO-GST-CEDAR",
+    "business_id": "DEMO-BIZ-CEDAR",
+    "status": "active"
+  },
+  {
+    "id": "DEMO-GST-CLOUD",
+    "business_id": "DEMO-BIZ-CLOUD",
+    "status": "active"
+  },
+  {
+    "id": "DEMO-GST-BRASS",
+    "business_id": "DEMO-BIZ-BRASS",
+    "status": "active"
+  },
+  {
+    "id": "DEMO-GST-PLUM",
+    "business_id": "DEMO-BIZ-PLUM",
+    "status": "active"
+  },
+  {
+    "id": "DEMO-GST-COPPER",
+    "business_id": "DEMO-BIZ-COPPER",
+    "status": "active"
+  }
+]
