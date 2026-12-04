@@ -1,0 +1,93 @@
+{
+  "status": "ok",
+  "seed": {
+    "id": "i1",
+    "kind": "domain",
+    "value": "notice-17.example"
+  },
+  "indicators": [
+    {
+      "id": "i1",
+      "kind": "domain",
+      "value": "notice-17.example",
+      "path_edge_ids": [],
+      "association_confidence": null
+    },
+    {
+      "id": "i2",
+      "kind": "certificate",
+      "value": "fixture-cert-17",
+      "path_edge_ids": [
+        "e1"
+      ],
+      "association_confidence": "high"
+    },
+    {
+      "id": "i3",
+      "kind": "domain",
+      "value": "check-32.example",
+      "path_edge_ids": [
+        "e1",
+        "e2"
+      ],
+      "association_confidence": "high"
+    },
+    {
+      "id": "i4",
+      "kind": "ip",
+      "value": "192.0.2.17",
+      "path_edge_ids": [],
+      "association_confidence": null
+    }
+  ],
+  "links": [
+    {
+      "id": "e1",
+      "from_id": "i1",
+      "to_id": "i2",
+      "relation": "presented_certificate",
+      "reason": "This domain presented the same low-frequency fictional certificate seen on another domain.",
+      "confidence": "high",
+      "context_only": false,
+      "evidence": [
+        {
+          "observation_id": "o1",
+          "source_ref": "observations.json#o1",
+          "observed_at": "2026-01-15T09:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "e2",
+      "from_id": "i2",
+      "to_id": "i3",
+      "relation": "presented_certificate",
+      "reason": "A second domain presented the same low-frequency fictional certificate.",
+      "confidence": "high",
+      "context_only": false,
+      "evidence": [
+        {
+          "observation_id": "o2",
+          "source_ref": "observations.json#o2",
+          "observed_at": "2026-01-16T09:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "e3",
+      "from_id": "i1",
+      "to_id": "i4",
+      "relation": "hosted_on",
+      "reason": "Shared hosting is weak evidence and is shown for context.",
+      "confidence": "low",
+      "context_only": true,
+      "evidence": [
+        {
+          "observation_id": "o3",
+          "source_ref": "observations.json#o3",
+          "observed_at": "2026-01-17T09:00:00Z"
+        }
+      ]
+    }
+  ]
+}
