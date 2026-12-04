@@ -1,0 +1,14 @@
+[
+  {
+    "id": "DEMO-SEBI-AURORA",
+    "business_id": "DEMO-BIZ-AURORA",
+    "authority": "SEBI",
+    "status": "active"
+  },
+  {
+    "id": "DEMO-SEBI-BRASS",
+    "business_id": "DEMO-BIZ-BRASS",
+    "authority": "SEBI",
+    "status": "active"
+  }
+]

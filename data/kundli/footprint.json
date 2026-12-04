@@ -1,0 +1,74 @@
+[
+  {
+    "id": "DEMO-WEB-AURORA",
+    "business_id": "DEMO-BIZ-AURORA",
+    "domains": [
+      "aurora-tin.example"
+    ],
+    "note": "Website listed in the fictional public footprint snapshot."
+  },
+  {
+    "id": "DEMO-WEB-MICA-NORTH",
+    "business_id": "DEMO-BIZ-MICA-NORTH",
+    "domains": [
+      "mica-harbor-north.example"
+    ],
+    "note": "Website listed in the fictional public footprint snapshot."
+  },
+  {
+    "id": "DEMO-WEB-MICA-SOUTH",
+    "business_id": "DEMO-BIZ-MICA-SOUTH",
+    "domains": [
+      "mica-harbor-south.example"
+    ],
+    "note": "Website listed in the fictional public footprint snapshot."
+  },
+  {
+    "id": "DEMO-WEB-AMBER",
+    "business_id": "DEMO-BIZ-AMBER",
+    "domains": [
+      "amber-lantern.example"
+    ],
+    "note": "Website listed in the fictional public footprint snapshot."
+  },
+  {
+    "id": "DEMO-WEB-CEDAR",
+    "business_id": "DEMO-BIZ-CEDAR",
+    "domains": [
+      "cedar-loom.example"
+    ],
+    "note": "Website listed in the fictional public footprint snapshot."
+  },
+  {
+    "id": "DEMO-WEB-PAPER",
+    "business_id": "DEMO-BIZ-PAPER",
+    "domains": [
+      "paper-fern.example"
+    ],
+    "note": "Website listed in the fictional public footprint snapshot."
+  },
+  {
+    "id": "DEMO-WEB-BRASS",
+    "business_id": "DEMO-BIZ-BRASS",
+    "domains": [
+      "brass-quill.example"
+    ],
+    "note": "Website listed in the fictional public footprint snapshot."
+  },
+  {
+    "id": "DEMO-WEB-PLUM",
+    "business_id": "DEMO-BIZ-PLUM",
+    "domains": [
+      "plum-relay.example"
+    ],
+    "note": "Website listed in the fictional public footprint snapshot."
+  },
+  {
+    "id": "DEMO-WEB-COPPER",
+    "business_id": "DEMO-BIZ-COPPER",
+    "domains": [
+      "copper-finch.example"
+    ],
+    "note": "Website listed in the fictional public footprint snapshot."
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "DEMO-REG-AURORA",
+    "business_id": "DEMO-BIZ-AURORA",
+    "name": "Aurora Tin Capital",
+    "status": "active"
+  },
+  {
+    "id": "DEMO-REG-MICA-NORTH",
+    "business_id": "DEMO-BIZ-MICA-NORTH",
+    "name": "Mica Harbor Services",
+    "status": "active"
+  },
+  {
+    "id": "DEMO-REG-MICA-SOUTH",
+    "business_id": "DEMO-BIZ-MICA-SOUTH",
+    "name": "Mica Harbor Services",
+    "status": "active"
+  },
+  {
+    "id": "DEMO-REG-AMBER",
+    "business_id": "DEMO-BIZ-AMBER",
+    "name": "Amber Lantern Trading",
+    "status": "closed"
+  },
+  {
+    "id": "DEMO-REG-CEDAR",
+    "business_id": "DEMO-BIZ-CEDAR",
+    "name": "Cedar Loom Works",
+    "status": "active"
+  },
+  {
+    "id": "DEMO-REG-PAPER",
+    "business_id": "DEMO-BIZ-PAPER",
+    "name": "Paper Fern Studio",
+    "status": "active"
+  },
+  {
+    "id": "DEMO-REG-CLOUD",
+    "business_id": "DEMO-BIZ-CLOUD",
+    "name": "Cloud Thimble Logistics",
+    "status": "active"
+  },
+  {
+    "id": "DEMO-REG-BRASS",
+    "business_id": "DEMO-BIZ-BRASS",
+    "name": "Brass Quill Advisory",
+    "status": "active"
+  },
+  {
+    "id": "DEMO-REG-PLUM",
+    "business_id": "DEMO-BIZ-PLUM",
+    "name": "Plum Relay Retail",
+    "status": "active"
+  },
+  {
+    "id": "DEMO-REG-COPPER",
+    "business_id": "DEMO-BIZ-COPPER",
+    "name": "Copper Finch Media",
+    "status": "active"
+  }
+]
