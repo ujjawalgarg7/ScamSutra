@@ -65,6 +65,14 @@ class BackendTests(unittest.TestCase):
         self.assertIn('style=solid', dot)
         self.assertEqual(app.path_label(SAMPLE['indicators'][2]), 'e1 -> e2')
 
+    def test_focused_graph_preserves_context_without_expansion(self):
+        graph = app.focused_graph(SAMPLE, 1)
+        self.assertEqual({i['id'] for i in graph['indicators']}, {'i1', 'i2', 'i4'})
+        self.assertEqual({l['id'] for l in graph['links']}, {'e1', 'e3'})
+        self.assertEqual(len(SAMPLE['indicators']), 4)
+        self.assertEqual(app.focused_graph(SAMPLE, 2), SAMPLE)
+
+
 
 @unittest.skipUnless(importlib.util.find_spec('streamlit'), 'Streamlit not installed')
 class StreamlitTests(unittest.TestCase):
