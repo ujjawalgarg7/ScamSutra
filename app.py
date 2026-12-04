@@ -71,6 +71,35 @@ def graph_dot(result):
     return '\n'.join(lines + ['}'])
 
 
+def focused_graph(result, depth):
+    """Select a seed-centered neighborhood without altering the investigation."""
+    reached = {result['seed']['id']}
+    frontier = set(reached)
+    for _ in range(depth):
+        neighbors = set()
+        for link in result['links']:
+            if link['context_only']:
+                continue
+            if link['from_id'] in frontier:
+                neighbors.add(link['to_id'])
+            if link['to_id'] in frontier:
+                neighbors.add(link['from_id'])
+        frontier = neighbors - reached
+        reached.update(frontier)
+        if not frontier:
+            break
+    visible = set(reached)
+    for link in result['links']:
+        if link['context_only'] and (link['from_id'] in reached or link['to_id'] in reached):
+            visible.update((link['from_id'], link['to_id']))
+    return {**result,
+            'indicators': [i for i in result['indicators'] if i['id'] in visible],
+            'links': [l for l in result['links']
+                      if l['from_id'] in visible and l['to_id'] in visible
+                      and ((l['from_id'] in reached and l['to_id'] in reached)
+                           or (l['context_only'] and (l['from_id'] in reached or l['to_id'] in reached)))]}
+
+
 def main():
     import streamlit as st
     st.set_page_config(page_title='ScamSutra | Investigation Console', page_icon='🔎', layout='wide')
@@ -197,11 +226,16 @@ def main():
             st.caption('Observation references: ' + (', '.join(a['evidence_refs']) or 'None'))
     with tabs[5]:
         st.caption('Solid links are traversable. Dashed links are context-only. Gold marks the seed.')
+        graph_result = result
         if len(case['indicators']) > 80:
-            st.info('Large result: graph is omitted to keep the UI responsive. All evidence remains in tables and downloads.')
+            depth = st.slider('Graph neighborhood depth (traversable hops)', 1, 8, 3)
+            graph_result = focused_graph(result, depth)
+            st.info(f"Showing {len(graph_result['indicators'])} of {len(case['indicators'])} indicators. All evidence remains in tables and downloads.")
+        if len(graph_result['indicators']) > 80:
+            st.info('Reduce the neighborhood depth to render the graph.')
         else:
             try:
-                st.graphviz_chart(graph_dot(result), use_container_width=True)
+                st.graphviz_chart(graph_dot(graph_result), use_container_width=True)
             except Exception as exc:
                 st.warning(f'Graph unavailable: {exc}. Evidence tables and downloads remain available.')
 

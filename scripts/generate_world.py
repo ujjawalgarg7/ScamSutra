@@ -124,7 +124,7 @@ def generate(data_dir: Path) -> None:
     (data_dir / "world").mkdir(parents=True, exist_ok=True)
     for name, payload in files.items():
         (data_dir / name).write_text(
-            json.dumps(payload, indent=2, sort_keys=True) + "\n", encoding="utf-8"
+            json.dumps(payload, indent=2, sort_keys=True) + "\n", encoding="utf-8", newline="\n"
         )
 
 
